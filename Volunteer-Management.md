@@ -101,7 +101,7 @@ The dataset includes three distinct volunteer programs:
 
 3. **After-School Youth Tutoring** - Academic support program requiring experience with children and availability during weekday afternoons
 
-### Volunteer Profiles
+### Volunteer Personas
 
 The dataset includes 10 volunteer personas with varied:
 - Skill sets (competencies) ranging from food handling to language support to first aid

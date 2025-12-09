@@ -37,7 +37,7 @@ Unfortunately, the full case management model requires a couple of org permissio
 To create an org with Case Management sample data loaded:
 
 ```
-cci task run load_casemgmt_sample_data --drop_missing_schema True
+cci task run load_dataset --mapping datasets/case_management/casemgmt_mapping.yml --sql_path datasets/case_management/casemgmt_data.sql --drop_missing_schema True
 ```
 
 Because we've included `drop_missing_schema` in the command, it will run with or without the additional features enabled. The rest of this document assumes you're working with the full dataset.

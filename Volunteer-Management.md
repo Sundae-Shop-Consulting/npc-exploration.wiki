@@ -15,7 +15,7 @@ To create a basic scratch org with Volunteer Management permissions enabled:
 ```
 cci org scratch dev vols --default --days 30
 cci flow run dev_org
-cci task run load_volunteer_sample_data
+cci task run load_dataset --mapping datasets/volunteer_management/volunteer_mapping.yml --sql_path datasets/volunteer_management/volunteer_data.sql
 ```
 
 This creates an org with:

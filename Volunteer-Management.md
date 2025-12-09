@@ -272,6 +272,6 @@ The load uses:
 
 ## Source Attribution
 
-The Quick Start configuration components are © Salesforce, Inc. and distributed under the Apache License 2.0. See the [NOTICE file]()https://github.com/Sundae-Shop-Consulting/npc-exploration/blob/main/NOTICE) for complete attribution.
+The Quick Start configuration components are © Salesforce, Inc. and distributed under the Apache License 2.0. See the [NOTICE file](https://github.com/Sundae-Shop-Consulting/npc-exploration/blob/main/NOTICE) for complete attribution.
 
 The sample dataset, configuration, and anything else in this repository not mentioned elsewhere are © 2025 Sundae Shop Consulting and distributed under the [project license](https://github.com/Sundae-Shop-Consulting/npc-exploration/blob/main/LICENSE).

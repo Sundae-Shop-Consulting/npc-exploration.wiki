@@ -36,7 +36,7 @@ To load Case Management sample data into your org:
 cci task run load_case_management_data
 ```
 
-Because we've included `drop_missing_schema` in the command, it will run with or without the additional features enabled. The rest of this document assumes you're working with the full dataset.
+Because we've included `drop_missing_schema` in the command, it will run with or without the additional features enabled, but if you don't enable them you won't have records that require those features. The rest of this document assumes you're working with the full dataset.
 
 ## Dataset Overview
 

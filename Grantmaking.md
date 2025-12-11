@@ -15,7 +15,7 @@ To create a basic scratch org with Grantmaking features enabled:
 ```
 cci org scratch dev grantmaking --default --days 30
 cci flow run dev_org
-cci task run load_dataset --mapping datasets/grantmaking/grantmaking_mapping.yml --sql_path datasets/grantmaking/grantmaking_data.sql
+cci task run load_grantmaking_data
 ```
 
 This creates an org with:

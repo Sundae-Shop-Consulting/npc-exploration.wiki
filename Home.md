@@ -12,6 +12,7 @@ This project provides a growing library of **Nonprofit Cloud sample datasets and
 | **[Volunteer Management](https://github.com/Sundae-Shop-Consulting/npc-exploration/wiki/Volunteer-Management)** | 100+ | 20+ | Programs, shifts, assignments, availability |
 | **[Grantmaking](https://github.com/Sundae-Shop-Consulting/npc-exploration/wiki/Grantmaking)** | 155+ | 27 | Applications, reviews, awards, outcomes |
 
+![A gif showing sample data in each of the apps](https://github.com/Sundae-Shop-Consulting/npc-exploration/blob/main/docs/images/apps_with_data.gif?raw=true)
 
 ## Quick Start
 

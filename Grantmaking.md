@@ -20,7 +20,6 @@ This creates an org with:
 - All core NPC features enabled (Program Management, Fundraising, Case Management, Group Membership)
 - Person Accounts enabled
 - Standard Grantmaking objects available
-- Sample grantmaking data loaded
 
 To load Grantmaking sample data into your org:
 

@@ -13,6 +13,7 @@ To create a basic scratch org with Fundraising features enabled:
 ```
 cci org scratch dev fundraising --default --days 30
 cci flow run dev_org
+cci task run load_fundraising_data
 ```
 
 This creates an org with:
@@ -21,12 +22,6 @@ This creates an org with:
 - Person Accounts enabled
 - Standard Fundraising objects available
 - Sample fundraising data loaded
-
-To load Fundraising sample data into your org:
-
-```
-cci task run load_fundraising_data
-```
 
 ### Dataset Purpose
 

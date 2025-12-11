@@ -15,7 +15,7 @@ To create a basic scratch org with Fundraising features enabled:
 ```
 cci org scratch dev fundraising --default --days 30
 cci flow run dev_org
-cci task run load_dataset --mapping datasets/fundraising/fundraising_mapping.yml --sql_path datasets/fundraising/fundraising_data.sql
+cci task run load_fundraising_data
 ```
 
 This creates an org with:

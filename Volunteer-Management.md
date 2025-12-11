@@ -15,16 +15,18 @@ To create a basic scratch org with Volunteer Management permissions enabled:
 ```
 cci org scratch dev vols --default --days 30
 cci flow run dev_org
-cci task run load_dataset --mapping datasets/volunteer_management/volunteer_mapping.yml --sql_path datasets/volunteer_management/volunteer_data.sql
 ```
 
 This creates an org with:
 - Volunteer Management permission sets assigned
 - All core NPC features enabled (Fundraising, Program Management, Grantmaking, Case Management)
 - Standard Volunteer Management objects available
-- Sample volunteer data loaded
 
-**Use this approach when:** You want to explore Volunteer Management in a standard NPC environment without additional customizations.
+To load sample Volunteer Management data:
+
+```
+cci task run load_volunteer_management_data
+```
 
 ### Org with Quick Start Configuration
 

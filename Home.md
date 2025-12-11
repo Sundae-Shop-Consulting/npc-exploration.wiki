@@ -45,7 +45,7 @@ cci org browser
 cci org scratch dev alldata --default --days 30
 cci flow run dev_org
 
-# Load everything (~10 minutes)
+# Load everything (~5 minutes)
 cci flow run load_all_datasets
 
 # Open org

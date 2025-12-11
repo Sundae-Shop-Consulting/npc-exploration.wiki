@@ -13,6 +13,7 @@ To create a basic scratch org with Grantmaking features enabled:
 ```
 cci org scratch dev grantmaking --default --days 30
 cci flow run dev_org
+cci task run load_grantmaking_data
 ```
 
 This creates an org with:
@@ -20,12 +21,7 @@ This creates an org with:
 - All core NPC features enabled (Program Management, Fundraising, Case Management, Group Membership)
 - Person Accounts enabled
 - Standard Grantmaking objects available
-
-To load Grantmaking sample data into your org:
-
-```
-cci task run load_grantmaking_data
-```
+- Sample grantmaking data loaded
 
 ### Dataset Purpose
 

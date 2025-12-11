@@ -15,8 +15,6 @@ These capabilities support downstream NPC scenarios such as fundraising, service
 
 ## Demo Org Creation
 
-### Baseline Org (No Sample Data)
-
 To create a scratch org with the Group Membership model enabled:
 
 ```bash
@@ -31,8 +29,6 @@ This will create an org with:
 * Contact-to-contact relationships
 * Account-to-account relationships
 * All core NPC data model objects required for party and group relationships
-
-### Org with Sample Data Loaded
 
 To load the Group Membership dataset:
 

@@ -30,7 +30,7 @@ Unfortunately, the full case management model requires a couple of org permissio
   a. Setup > Program and Benefit Management Settings > Create and manage program cohorts.
   b. Setup > Benefit Disbursement Settings > Create and manage benefit disbursements.
 
-To create an org with Case Management sample data loaded:
+To load Case Management sample data into your org:
 
 ```
 cci task run load_case_management_data

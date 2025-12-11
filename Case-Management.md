@@ -27,8 +27,8 @@ Unfortunately, the full case management model requires a couple of org permissio
 
 1. Create a partial dataset that doesn't include anything related to Program Cohorts or Benefit Disbursements
 2. Manually enable these two features in Setup before loading the dataset
-  a. Setup > Program and Benefit Management Settings > Create and manage program cohorts.
-  b. Setup > Benefit Disbursement Settings > Create and manage benefit disbursements.
+   a. Setup > Program and Benefit Management Settings > Create and manage program cohorts.
+   b. Setup > Benefit Disbursement Settings > Create and manage benefit disbursements.
 
 To load Case Management sample data into your org:
 

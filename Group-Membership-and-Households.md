@@ -1,7 +1,3 @@
-Below is a **complete draft wiki page** for your **Group Membership dataset**, modeled on the structure, tone, and level of detail of the Case Management wiki you shared. It incorporates all objects and relationships found in your SQL file  and frames the dataset around Nonprofit Cloud’s **Group Membership**, **Households**, and **Party Relationship** features.
-
----
-
 # Group Membership Demo Org Setup
 
 This guide explains how to create demo orgs with Group Membership configuration and sample data for exploring the Nonprofit Cloud household model, party relationships, and group-based account/contact structures.
@@ -40,8 +36,8 @@ This will create an org with:
 
 To load the Group Membership dataset:
 
-```bash
-cci task run load_dataset --mapping datasets/group_membership/group_membership_mapping.yml --sql_path datasets/group_membership/group_membership_data.sql
+```
+cci task run load_group_membership_data
 ```
 ## Dataset Overview
 

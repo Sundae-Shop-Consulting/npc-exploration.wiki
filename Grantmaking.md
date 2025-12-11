@@ -8,8 +8,6 @@ The Grantmaking dataset demonstrates how foundations and grantmaking organizatio
 
 ## Demo Org Creation
 
-### Baseline Org (Standard Configuration)
-
 To create a basic scratch org with Grantmaking features enabled:
 
 ```
@@ -25,7 +23,11 @@ This creates an org with:
 - Standard Grantmaking objects available
 - Sample grantmaking data loaded
 
-## Data
+To load Grantmaking sample data into your org:
+
+```
+cci task run load_grantmaking_data
+```
 
 ### Dataset Purpose
 

@@ -10,6 +10,7 @@ We currently have datasets for:
 * **Case Management**
 * **Volunteer Management**
 * **Fundraising**
+* **Grantmaking**
 
 All of these are generated from scenario-based prompts and AI-assisted data creation.
 
@@ -26,8 +27,6 @@ These are known gaps and active areas for future work:
 
 * **Human-crafted scenario refinement**
   The stories and data are AI-generated and have had minimal manual revision.
-
-* **A Grantmaking dataset**
 
 * **Automated Data Processing Engine setup**
   Many rollups and aggregates are blank until DPE definitions are activated and run.

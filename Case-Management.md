@@ -8,8 +8,6 @@ Case Management in Nonprofit Cloud provides a comprehensive framework for organi
 
 ## Demo Org Creation
 
-### Baseline Org (No Sample Data)
-
 To create a scratch org with Case Management permissions enabled:
 
 ```
@@ -24,8 +22,6 @@ This creates an org with:
 - Advanced Program Management features
 - Document Checklist capabilities
 - All core NPC features enabled (Fundraising, Program Management, Volunteer Management, Grantmaking)
-
-### Org with Sample Data
 
 Unfortunately, the full case management model requires a couple of org permissions that aren't (yet?) available in scratch org definition files, which is what this automation is using to make all these NPC features available. You have two options:
 
